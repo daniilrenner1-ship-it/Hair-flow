@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "wavey_hair_reborn",
+  "version": "${version}",
+  "name": "Wavey Hair Reborn",
+  "description": "Client-side animated hair framework with configurable spring-chain physics.",
+  "authors": ["Wavey Hair Reborn contributors"],
+  "contact": {
+    "issues": "https://github.com/your-name/wavey-hair-reborn/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.waveyhairreborn.WaveyHairRebornClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
